@@ -1,2 +1,4 @@
 [![Boot.dev Introduction to Python Course certificate](https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/113f6aef-f420-4dd3-8020-719ef01b3256.jpeg?v=1791032961)](https://www.boot.dev/certificates/113f6aef-f420-4dd3-8020-719ef01b3256)
 [![Boot.dev Build a BookBot in Python certificate](https://api.boot.dev/v1/static/certificate/283f6c19-b798-471f-b64f-8095d001b1a8)](https://www.boot.dev/certificates/283f6c19-b798-471f-b64f-8095d001b1a8)
+[![Boot.dev Learn Linux certificate](https://api.boot.dev/v1/static/certificate/de927b3e-c3ed-4bf1-9b6f-1e4ceade1123)](https://www.boot.dev/certificates/de927b3e-c3ed-4bf1-9b6f-1e4ceade1123)
+[![Boot.dev Learn Git certificate](https://api.boot.dev/v1/static/certificate/e623ff2d-660c-4178-84a1-28c4caf9dc98)](https://www.boot.dev/certificates/e623ff2d-660c-4178-84a1-28c4caf9dc98)
